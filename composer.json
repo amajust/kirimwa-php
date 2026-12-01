@@ -1,0 +1,43 @@
+{
+  "name": "kirimwa/kirimwa",
+  "description": "PHP client for the KirimWA WhatsApp Gateway & OTP API (https://kirimwa.cloud)",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-gateway",
+    "whatsapp-api",
+    "otp",
+    "gateway",
+    "api",
+    "kirimwa",
+    "notification",
+    "laravel",
+    "codeigniter",
+    "indonesia"
+  ],
+  "homepage": "https://kirimwa.cloud",
+  "support": {
+    "docs": "https://kirimwa.cloud/docs",
+    "issues": "https://github.com/amajust/kirimwa-php/issues",
+    "source": "https://github.com/amajust/kirimwa-php"
+  },
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Kirimwa\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Kirimwa\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/ClientTest.php"
+  }
+}
